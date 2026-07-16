@@ -1,0 +1,154 @@
+            body{
+                margin: 0;
+                padding-top: 60px;
+                padding-left: 80px;
+            }
+            .header{
+                height: 55px;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                border-bottom-style: solid;
+                border-bottom-width: 1px;
+                border-bottom-color:rgb(222,222,222);
+                margin-bottom: 20px;
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                background-color: white;
+            }
+            .left-section{
+                display: flex;
+                align-items: center;
+            }
+            .hamburger{
+                height: 20px;
+                margin-left: 24px;
+                margin-right: 24px;
+            }
+            .youtube{
+                height: 18px;
+            }
+            .middle-section{
+                flex: 1;
+                margin-left: 70px;
+                margin-right: 35px;
+                max-width: 500px;
+                display: flex;
+                align-items: center;
+                width: 0;
+            }
+            .search-bar{
+                flex: 1;
+                height:31px;
+                padding-left: 10px;
+                border: solid;
+                border-color:rgb(186,180,180);
+                border-width:1px;
+                border-radius:2px;
+            }
+            .search-button{
+                height:34px;
+                width: 60px;
+                border: solid;
+                border-color: rgb(186, 180, 180);
+                border-width: 1px;
+            }
+            .search-icon{
+                height: 22px;
+            }
+            .voice-button{
+                margin-left: 10px;
+                height: 34px;
+                width: 35px;
+                border: none;
+                border-radius: 20px;
+                background-color: rbg(248, 248, 248);
+            }
+            .voice-icon{
+                height: 22px;
+            }
+            .right-section{
+                display: flex;
+                align-items: center;
+                width: 160px;
+                margin-right: 20px;
+                justify-content: space-around;
+                flex-shrink: 0;
+            }
+            .upload-icon{
+                height: 22px;
+                margin-right: 25px;
+            }
+            .app-icon{
+                height: 22px;
+                margin-right: 25px;
+            }
+            .notification-icon{
+                height: 22px;
+                margin-right: 25px;
+            }
+            .image{
+                height: 30px;
+                border-radius: 15px;
+            }
+            .sidebar{
+                background-color: white;
+                width: 65px;
+                position:fixed;
+                top: 50px;
+                left: 0;
+                bottom:0;
+                top: 60px;
+            }
+
+
+            .video-grid{
+                display: grid;
+                grid-template-columns:1fr 1fr 1fr ;
+                column-gap:16px ;
+                row-gap:40px ;
+            }
+            .thum{
+                display: inline-block;
+            }
+            .thumnail-video{
+                width: 100%;
+                margin-bottom: 10px;
+            }
+            .video-tittle{
+                margin-top: 0px;
+                font-family: arial;
+                font-size: 14px;
+                font-weight: bold;
+                line-height: 20px;
+            }
+            .stats{
+                display: inline-block;
+                margin-top: 0px;
+                font-family: arial;
+                font-size:12px;
+            }
+
+            .vedio-info-grid{
+                display: grid;
+                grid-template-columns:50px 1fr;
+            }
+            .channel-picture{
+                width:50px;
+                vertical-align: top;
+            }
+            .video-info{
+                
+                width:200px;
+            }
+            .profile{
+                width: 40px;
+                border-radius: 50px
+            }
+            .video-author{
+                margin-bottom: 0px;
+                font-family: arial;
+                font-size: 12px;
+            }
